@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LifePlus Hospital</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="hospital.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-container">
+    <div class="brand">
+      <div class="logo">+</div>
+      <div>
+        <h1>LifePlus Hospital</h1>
+        <p>Caring for Life, Every Day</p>
+      </div>
+    </div>
+
+    <div class="social-icons">
+      <a href="#"><img src="https://img.icons8.com/ios-filled/24/ffffff/facebook-new.png"/></a>
+      <span class="divider"></span>
+      <a href="#"><img src="https://img.icons8.com/ios-filled/24/ffffff/instagram-new.png"/></a>
+      <span class="divider"></span>
+      <a href="#"><img src="https://img.icons8.com/ios-filled/24/ffffff/linkedin.png"/></a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Advanced Healthcare With a Human Touch</h2>
+    <p>
+      LifePlus Hospital is a multi-specialty healthcare center offering
+      world-class medical services with compassion, technology, and trust.
+    </p>
+    <button id="bookBtn">Book Appointment</button>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.pexels.com/photos/4021779/pexels-photo-4021779.jpeg" alt="Hospital">
+  </div>
+</section>
+
+<section class="about reveal">
+  <h3>About LifePlus Hospital</h3>
+  <p>
+    Established in 2012, LifePlus Hospital has been serving patients with
+    advanced medical care across multiple specialties. Our mission is to
+    provide ethical, affordable, and patient-focused healthcare backed by
+    experienced doctors and modern infrastructure.
+  </p>
+</section>
+
+<section class="services reveal">
+  <h3>Our Medical Services</h3>
+  <div class="services-grid">
+    <div class="service-card">
+      <img src="https://img.icons8.com/color/64/000000/hospital-room.png" alt="Emergency"/>
+      <h4>Emergency & Trauma Care</h4>
+      <p>24/7 emergency services with rapid response teams, fully equipped ICUs, and advanced life-support systems.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="https://img.icons8.com/color/64/000000/heart-with-pulse.png" alt="Cardiology"/>
+      <h4>Cardiology</h4>
+      <p>Diagnosis and treatment of heart conditions by experienced cardiologists using state-of-the-art cardiac technology.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="https://static.thenounproject.com/png/bone-icon-4739231-512.png" alt="Orthopedics"/>
+      <h4>Orthopedics</h4>
+      <p>Specialized care for bone, joint, and spine conditions including surgeries and rehabilitation.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="https://static.thenounproject.com/png/x-ray-icon-1575979-512.png" alt="Diagnostics"/>
+      <h4>Diagnostics</h4>
+      <p>Advanced lab testing, imaging, MRI, CT scans, and health check-up packages for accurate diagnosis.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="https://img.icons8.com/color/96/000000/syringe.png" alt="Vaccination"/>
+      <h4>Vaccination</h4>
+      <p>Comprehensive immunization programs for children and adults with professional guidance.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="https://img.icons8.com/color/64/000000/mental-health.png" alt="Mental Health"/>
+      <h4>Mental Health</h4>
+      <p>Professional counseling and therapy sessions to support mental well-being.</p>
+    </div>
+  </div>
+</section>
+
+<section class="doctors reveal">
+  <h3>Our Specialists</h3>
+  <div class="doctor-grid">
+    <div class="doctor-card">
+      <img src="https://img.freepik.com/premium-photo/studio-shot-mature-indian-man-doctor-against-black-background_251136-42042.jpg" alt="Dr. Anil Mehta"/>
+      <h4>Dr. Anil Mehta</h4>
+      <p>Cardiologist (15+ Years)</p>
+    </div>
+
+    <div class="doctor-card">
+      <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Dr. Neha Sharma"/>
+      <h4>Dr. Neha Sharma</h4>
+      <p>Orthopedic Surgeon</p>
+    </div>
+
+    <div class="doctor-card">
+      <img src="https://media.istockphoto.com/id/862718170/photo/im-full-of-medical-know-how.jpg?s=612x612&w=0&k=20&c=hTmrC6qm_3KsqYVS-wD9H9L7kmK5saGGDSdIKHFkVsg=" alt="Dr. Rohan Patel"/>
+      <h4>Dr. Rohan Patel</h4>
+      <p>General Physician</p>
+    </div>
+  </div>
+</section>
+
+<section class="appointment reveal" id="appointment">
+  <h3>Book an Appointment</h3>
+  <form id="appointmentForm">
+    <input type="text" placeholder="Patient Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <input type="date" placeholder="Preferred Date" required>
+    <input type="time" placeholder="Preferred Time" required>
+    <select required>
+      <option value="">Select Department</option>
+      <option>Cardiology</option>
+      <option>Orthopedics</option>
+      <option>General Medicine</option>
+      <option>Diagnostics</option>
+    </select>
+    <textarea placeholder="Describe your concern" required></textarea>
+    <button type="submit">Submit Request</button>
+    <p class="success-msg" id="successMsg">✔ Appointment request submitted successfully</p>
+  </form>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <h4>LifePlus Hospital</h4>
+      <p>Delivering trusted healthcare with compassion, innovation, and excellence.</p>
+    </div>
+    <div>
+      <h4>Why Choose Us</h4>
+      <p>✔ Experienced Specialists</p>
+      <p>✔ 24/7 Emergency Care</p>
+      <p>✔ Modern Infrastructure</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>📍 Ahmedabad, India</p>
+      <p>📞 +91 98765 43210</p>
+      <p>✉ care@lifeplus.com</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2025 LifePlus Hospital. All rights reserved.</div>
+</footer>
+
+<script src="hospital.js"></script>
+</body>
+</html>
